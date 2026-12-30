@@ -17,8 +17,7 @@ export default tsEslint.config(
     languageOptions: {
       parserOptions: {
         projectService: {
-          allowDefaultProject: ["*.js", "*.mjs"],
-          defaultProject: "tsconfig.json",
+          EXPERIMENTAL_backend: "tsgo",
         },
         tsconfigRootDir: import.meta.dirname,
       },
@@ -132,6 +131,10 @@ export default tsEslint.config(
       "@typescript-eslint/no-unsafe-argument": "off",
       "@typescript-eslint/no-unsafe-member-access": "off",
     },
+  },
+  {
+    files: ["**/*.js", "**/*.mjs"],
+    extends: [tsEslint.configs.disableTypeChecked],
   },
   eslintConfigPrettier,
 );
