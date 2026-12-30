@@ -35,7 +35,7 @@
     "minimatch": "11.0.25",
     "prettier": "3.10.1",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.74.0"
+    "typescript-eslint": "8.79.0"
   },
   "packageManager": "pnpm@12.25.1"
 }
