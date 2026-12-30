@@ -42,8 +42,8 @@ export function diffLockFile(oldLock: string, newLock: string): string[] {
 
   const output = ["| package | old | new |", "|   :-:   | :-: | :-: |"];
 
-  for (const { package: pkg, oldVersion, newVersion } of packages) {
-    output.push(`| ${pkg} | ${oldVersion || ""} | ${newVersion || ""} |`);
+  for (const { package: pkg, oldVersion = "", newVersion = "" } of packages) {
+    output.push(`| ${pkg} | ${oldVersion} | ${newVersion} |`);
   }
 
   return output;
