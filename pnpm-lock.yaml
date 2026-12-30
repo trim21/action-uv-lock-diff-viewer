@@ -231,8 +231,8 @@ importers:
         specifier: 9.1.7
         version: 9.1.7
       js-toml:
-        specifier: 2.0.2
-        version: 2.0.2
+        specifier: 2.0.3
+        version: 2.0.3
       minimatch:
         specifier: 11.0.25
         version: 11.0.25
@@ -1203,8 +1203,8 @@ packages:
   jju@1.4.0:
     resolution: {integrity: sha512-8wb9Yw966OSxApiCt0K3yNJL8pnNeIv+OEq2YMidz4FKP6nonSRoOXc80iXY4JaN2FC11B9qsNmDsm+ZOfMROA==}
 
-  js-toml@2.0.2:
-    resolution: {integrity: sha512-Xi7pOQnEpI6gh3yw+Fzr5KS5mxefo+VVCn7JWiOBNPlXQCMl3ecgAH3zpKaFqiYyGxpXBLilcrVZ2AkYhlnQCQ==}
+  js-toml@2.0.3:
+    resolution: {integrity: sha512-AiphgH1NaVB/1Nof16o3VuUGv5HhycapJ/LWuyjaX76jbjQNZBQye/U10cC9/R5nWkVppX/iFPdH+8Bi8h6F2w==}
 
   jsesc@3.1.0:
     resolution: {integrity: sha512-/sM3dO2FOzXjKQhJuo0Q173wf2KOo8t4I8vHy6lF9poUp7bKT0/NHE8fPX23PwfhnykfqnC2xRxOnVw5XuGIaA==}
@@ -2330,7 +2330,7 @@ snapshots:
 
   jju@1.4.0: {}
 
-  js-toml@2.0.2:
+  js-toml@2.0.3:
     dependencies:
       chevrotain: 12.0.0
       xregexp: 5.1.3
