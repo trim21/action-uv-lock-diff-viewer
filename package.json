@@ -20,7 +20,7 @@
     "@actions/github": "9.1.1",
     "@eslint/js": "10.0.1",
     "typebox": "1.4.7",
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "@typescript/native": "npm:typescript@7.1.2",
     "esbuild": "0.28.2",
     "eslint": "10.16.0",
